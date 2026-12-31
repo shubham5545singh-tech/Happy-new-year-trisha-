@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy New Year 2027, Trisha</title>
+<meta name="claude:search" content="A pastel New Year 2027 surprise website in Hinglish for Trisha, with a countdown, shayari, gift box, scratch card, fireworks and a funny quiz.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="float" aria-hidden="true"></div>
+<button id="music" aria-pressed="false">🎵 Play music</button>
+<audio id="song" src="music/loop.wav" loop preload="auto"></audio>
+<main>
+<section id="welcome" class="on">
+  <div class="big">🦋</div>
+  <h1>Hey Trisha! 💖</h1>
+  <h2>Happy New Year 2027! 🎉</h2>
+  <p>Tumhare liye ek special surprise hai.</p>
+  <button class="btn" data-go="count">Open Your Surprise 💌</button>
+</section>
+<section id="count"><div id="num" aria-live="assertive">3</div></section>
+<section id="shayari">
+  <div class="card"><div class="deco">🌸 🦋 ✨ 🌷</div>
+  <p class="verse">Har subah tumhare liye ek nayi khushi laaye,<br>Har shaam tumhare chehre par muskaan laaye,<br>Zindagi ka har din ho tumhare liye khaas,<br>Naya saal tumhare saare sapne sach kar jaaye. 💖</p>
+  <div class="deco">🌷 ✨ 🦋 🌸</div></div>
+  <button class="btn" data-go="gift">Next Surprise 🎁</button>
+</section>
+<section id="gift">
+  <h2>Trisha, tumhare liye ek special gift! 🎁</h2>
+  <button id="box" aria-label="Gift box kholo">🎁</button>
+  <p id="hint">Box par tap karo</p>
+  <div id="giftmsg" hidden>
+    <div class="card"><p class="verse">Har phool ki apni ek kahani hoti hai,<br>Har muskaan ki apni ek nishani hoti hai,<br>Tum hamesha khush raho Trisha,<br>Kyunki tumhari muskaan bahut pyari hoti hai. 🦋</p></div>
+    <button class="btn" data-go="scratch">Continue 💗</button>
+  </div>
+</section>
+<section id="scratch">
+  <h2>Ise scratch karo ✨</h2>
+  <div id="pad"><div><strong>Keep smiling, Trisha! 💗</strong><p>Tumhari muskaan tumhari ek khoobsurat pehchaan hai. ✨</p></div><canvas id="cover" aria-label="Scratch card"></canvas></div>
+  <button class="link" id="reveal">Scratch nahi ho raha? Yahan dabao</button>
+  <button class="btn" id="next" data-go="wish" hidden>Continue 💗</button>
+</section>
+<section id="wish">
+  <div class="deco">🎈 🦋 ⭐ 🎈</div>
+  <div class="card">
+    <h2>Happy New Year once again, Trisha! 🎉</h2>
+    <p>Dua hai ki ye naya saal tumhari zindagi mein dher saari khushiyan lekar aaye. Tumhare saare sapne poore hon, har kadam par tumhe kamyabi mile aur tumhare chehre ki muskaan kabhi kam na ho.</p>
+    <p>Jo tum chaho woh tumhe mile, aur jo mile woh tumhe khush rakhe. 💖</p>
+    <p>Hamesha aise hi khush rehna aur apni pyari si nautanki se sabko hasate rehna! 😂🦋</p>
+  </div>
+  <button class="btn" data-go="quiz">Ek aakhri sawaal 😄</button>
+</section>
+<section id="quiz">
+  <div class="card">
+    <h2>Sabse zyada nautanki kaun karta hai? 😂</h2>
+    <div id="zone"><button class="btn alt" id="run">Tum 😂</button></div>
+    <button class="btn" data-go="end">Main 😎</button>
+  </div>
+</section>
+<section id="end">
+  <div class="big">😂</div>
+  <h2>Mujhe pata tha, aakhir sach bahar aa hi gaya! 😂😂</h2>
+  <p>Chalo nautanki, Happy New Year 2027 once again! 💖🎉</p>
+  <button class="btn" data-go="welcome">Replay Surprise 🔄</button>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
